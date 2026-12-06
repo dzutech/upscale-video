@@ -33,3 +33,20 @@ It also installs the tools the script needs, skipping any that are already there
   [v0.2.5.0 release](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0) (~52 MB download).
   It is checked against a pinned SHA-256, and the binary and its `models/` are unpacked into
   `~/.local/share/upscale-video/realesrgan/`. They are not tracked in this repo.
+
+## Uninstall
+
+Without cloning the repo:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/dzutech/upscale-video/main/uninstall.sh | bash
+```
+
+Or from a checkout:
+
+```bash
+./uninstall.sh
+```
+
+Removes the `~/.local/bin/upscale-video` link and the `~/.local/share/upscale-video/` folder, including
+Real-ESRGAN. ffmpeg stays installed, since other programs may use it (`brew uninstall ffmpeg` removes it).
