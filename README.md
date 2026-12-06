@@ -26,6 +26,10 @@ Or from a checkout:
 Either way, it puts `upscale-video.sh` in `~/.local/share/upscale-video/` and links it as
 `~/.local/bin/upscale-video`. Make sure `~/.local/bin` is on your `PATH`. Run it again to update.
 
-The Real-ESRGAN binary and models (~70 MB) are not tracked here. They stay in
-`~/.local/share/upscale-video/realesrgan/`. To set them up on a new machine, unzip the macOS
-`realesrgan-ncnn-vulkan` release from <https://github.com/xinntao/Real-ESRGAN/releases> there.
+It also installs the tools the script needs, skipping any that are already there:
+
+- **ffmpeg**, with Homebrew (`brew install ffmpeg`).
+- **Real-ESRGAN**: the official macOS `realesrgan-ncnn-vulkan`
+  [v0.2.5.0 release](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.5.0) (~52 MB download).
+  It is checked against a pinned SHA-256, and the binary and its `models/` are unpacked into
+  `~/.local/share/upscale-video/realesrgan/`. They are not tracked in this repo.
