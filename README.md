@@ -11,12 +11,20 @@ Real-ESRGAN (`realesrgan-ncnn-vulkan` and its `models/`).
 
 ## Install
 
+Without cloning the repo:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/dzutech/upscale-video/main/install.sh | bash
+```
+
+Or from a checkout:
+
 ```bash
 ./install.sh
 ```
 
-Copies `upscale-video.sh` to `~/.local/share/upscale-video/` and links it as
-`~/.local/bin/upscale-video`. Rerun after edits.
+Either way, it puts `upscale-video.sh` in `~/.local/share/upscale-video/` and links it as
+`~/.local/bin/upscale-video`. Make sure `~/.local/bin` is on your `PATH`. Run it again to update.
 
 The Real-ESRGAN binary and models (~70 MB) are not tracked here. They stay in
 `~/.local/share/upscale-video/realesrgan/`. To set them up on a new machine, unzip the macOS
